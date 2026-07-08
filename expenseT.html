@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expensr Tracker</title>
+    <link rel="stylesheet" href="expenseT.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+     <div class="container">
+
+        <div class="header-container">
+            <h1>Expense Tracker</h1>
+            <p>Track your income and expenses easily</p>
+        </div>
+
+        <!--               -->
+        <div class="main-container">
+       
+          <div class="the-summery-container"> 
+            <h1>Balance Summary</h1>
+            <div class="balance-sum-container">
+                <div class="total-b">
+                    <p>Total Balance</p>
+                    <h1>$000.00</h1>
+                </div>
+                <div class="total-i">
+                    <p>Total Income</p>
+                    <h1><span>+</span>$000.00</h1>
+                </div>
+                <div class="total-e">
+                    <p>Total Expenses</p>
+                    <h1><span>-</span>$000.00</h1>
+                </div>
+            </div>
+          </div>
+
+        <!--         -->
+        <div class="transaction-container">
+
+            <div class="add-transactions-all-container">
+                <h1>Add New Transaction</h1>
+
+                <div class="add-transactions-sub-container">
+                   <h4>New Transaction</h4>
+                   <form class="input-lable">
+                       
+                       <label>Transaction Title</label>
+                       <input type="text" name="" id="title" required placeholder="Enter the name of the transaction. example : income , bonus...">
+                        <label>Amount</label>
+                        <input type="text" name="amount" id="amount" required placeholder="Enter the amount. example: 10, 000 , 20,00...">
+                        <label for="category">Category</label>
+                      <div class="radio-container">
+
+    <label class="radio-item">
+        <input
+            type="radio"
+            name="category"
+            value="Income"
+            required
+        >
+        Income
+    </label>
+
+    <label class="radio-item">
+        <input
+            type="radio"
+            name="category"
+            value="Expense"
+            required
+        >
+        Expense
+    </label>
+
+</div>
+                        
+                        <button type="submit" id="btn">Add Transactions</button>
+                 
+                   </form>
+                   
+                   
+                </div>
+            </div>
+
+            <div class="history-transactions-all-container">
+                <h1>Recent Transaction </h1>
+                <div class="history-transactions-sub-container">
+                    <h4>Transaction History</h4>
+                    <ul class="unordered-list">
+                         <!-- add list items here -->
+                    </ul>
+
+                </div>
+            </div>
+
+
+        </div>
+     </div>
+
+     <script src="expenseT.js"></script>
+</body>
+</html>
